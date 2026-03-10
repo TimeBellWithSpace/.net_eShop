@@ -1,0 +1,183 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\eshop\\Catalog.Domain\\Catalog.Domain.csproj": {}
+  },
+  "projects": {
+    "D:\\eshop\\Catalog.Domain\\Catalog.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\eshop\\Catalog.Domain\\Catalog.Domain.csproj",
+        "projectName": "Catalog.Domain",
+        "projectPath": "D:\\eshop\\Catalog.Domain\\Catalog.Domain.csproj",
+        "packagesPath": "C:\\Users\\windfall\\.nuget\\packages\\",
+        "outputPath": "D:\\eshop\\Catalog.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "D:\\editor_tool\\c_c++\\VS2022\\shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\windfall\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\eshop\\eShop.Shared\\eShop.Shared.csproj": {
+                "projectPath": "D:\\eshop\\eShop.Shared\\eShop.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "centralPackageVersions": {
+            "AutoMapper": "12.0.1",
+            "MediatR": "12.0.1",
+            "Microsoft.AspNetCore.OpenApi": "8.0.0",
+            "Microsoft.EntityFrameworkCore": "8.0.2",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.2",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.2",
+            "Microsoft.Extensions.DependencyInjection": "10.0.3",
+            "Newtonsoft.Json": "13.0.3",
+            "RabbitMQ.Client": "6.8.1",
+            "StackExchange.Redis": "2.7.33",
+            "Swashbuckle.AspNetCore": "6.6.2",
+            "System.Buffers": "4.5.1",
+            "System.Threading.Tasks.Dataflow": "8.0.0"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\eshop\\eShop.Shared\\eShop.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\eshop\\eShop.Shared\\eShop.Shared.csproj",
+        "projectName": "eShop.Shared",
+        "projectPath": "D:\\eshop\\eShop.Shared\\eShop.Shared.csproj",
+        "packagesPath": "C:\\Users\\windfall\\.nuget\\packages\\",
+        "outputPath": "D:\\eshop\\eShop.Shared\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "fallbackFolders": [
+          "D:\\editor_tool\\c_c++\\VS2022\\shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\windfall\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[10.0.3, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "AutoMapper": "12.0.1",
+            "MediatR": "12.0.1",
+            "Microsoft.AspNetCore.OpenApi": "8.0.0",
+            "Microsoft.EntityFrameworkCore": "8.0.2",
+            "Microsoft.EntityFrameworkCore.Design": "8.0.2",
+            "Microsoft.EntityFrameworkCore.SqlServer": "8.0.2",
+            "Microsoft.Extensions.DependencyInjection": "10.0.3",
+            "Newtonsoft.Json": "13.0.3",
+            "RabbitMQ.Client": "6.8.1",
+            "StackExchange.Redis": "2.7.33",
+            "Swashbuckle.AspNetCore": "6.6.2",
+            "System.Buffers": "4.5.1",
+            "System.Threading.Tasks.Dataflow": "8.0.0"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+D:\eshop\Basket.Domain\bin\Debug\net8.0\Basket.Domain.deps.json
+D:\eshop\Basket.Domain\bin\Debug\net8.0\Basket.Domain.dll
+D:\eshop\Basket.Domain\bin\Debug\net8.0\Basket.Domain.pdb
+D:\eshop\Basket.Domain\bin\Debug\net8.0\eShop.Shared.dll
+D:\eshop\Basket.Domain\bin\Debug\net8.0\eShop.Shared.pdb
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.Domain.csproj.AssemblyReference.cache
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.Domain.AssemblyInfoInputs.cache
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.Domain.AssemblyInfo.cs
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.Domain.csproj.CoreCompileInputs.cache
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.D.5F5A86F0.Up2Date
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.Domain.dll
+D:\eshop\Basket.Domain\obj\Debug\net8.0\refint\Basket.Domain.dll
+D:\eshop\Basket.Domain\obj\Debug\net8.0\Basket.Domain.pdb
+D:\eshop\Basket.Domain\obj\Debug\net8.0\ref\Basket.Domain.dll

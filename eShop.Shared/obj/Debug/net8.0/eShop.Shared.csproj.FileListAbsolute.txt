@@ -1,0 +1,12 @@
+D:\eshop\eShop.Shared\bin\Debug\net8.0\eShop.Shared.deps.json
+D:\eshop\eShop.Shared\bin\Debug\net8.0\eShop.Shared.dll
+D:\eshop\eShop.Shared\bin\Debug\net8.0\eShop.Shared.pdb
+D:\eshop\eShop.Shared\obj\Debug\net8.0\eShop.Shared.csproj.AssemblyReference.cache
+D:\eshop\eShop.Shared\obj\Debug\net8.0\eShop.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\eshop\eShop.Shared\obj\Debug\net8.0\eShop.Shared.AssemblyInfoInputs.cache
+D:\eshop\eShop.Shared\obj\Debug\net8.0\eShop.Shared.AssemblyInfo.cs
+D:\eshop\eShop.Shared\obj\Debug\net8.0\eShop.Shared.csproj.CoreCompileInputs.cache
+D:\eshop\eShop.Shared\obj\Debug\net8.0\eShop.Shared.dll
+D:\eshop\eShop.Shared\obj\Debug\net8.0\refint\eShop.Shared.dll
+D:\eshop\eShop.Shared\obj\Debug\net8.0\eShop.Shared.pdb
+D:\eshop\eShop.Shared\obj\Debug\net8.0\ref\eShop.Shared.dll

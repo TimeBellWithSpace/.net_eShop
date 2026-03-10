@@ -1,0 +1,15 @@
+D:\eshop\eShop.EventBus\bin\Debug\net8.0\eShop.EventBus.deps.json
+D:\eshop\eShop.EventBus\bin\Debug\net8.0\eShop.EventBus.dll
+D:\eshop\eShop.EventBus\bin\Debug\net8.0\eShop.EventBus.pdb
+D:\eshop\eShop.EventBus\bin\Debug\net8.0\eShop.Shared.dll
+D:\eshop\eShop.EventBus\bin\Debug\net8.0\eShop.Shared.pdb
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.EventBus.csproj.AssemblyReference.cache
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.EventBus.GeneratedMSBuildEditorConfig.editorconfig
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.EventBus.AssemblyInfoInputs.cache
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.EventBus.AssemblyInfo.cs
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.EventBus.csproj.CoreCompileInputs.cache
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.Ev.CC3B9909.Up2Date
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.EventBus.dll
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\refint\eShop.EventBus.dll
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\eShop.EventBus.pdb
+D:\eshop\eShop.EventBus\obj\Debug\net8.0\ref\eShop.EventBus.dll

@@ -1,0 +1,15 @@
+D:\eshop\Catalog.Domain\bin\Debug\net8.0\Catalog.Domain.deps.json
+D:\eshop\Catalog.Domain\bin\Debug\net8.0\Catalog.Domain.dll
+D:\eshop\Catalog.Domain\bin\Debug\net8.0\Catalog.Domain.pdb
+D:\eshop\Catalog.Domain\bin\Debug\net8.0\eShop.Shared.dll
+D:\eshop\Catalog.Domain\bin\Debug\net8.0\eShop.Shared.pdb
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.csproj.AssemblyReference.cache
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.AssemblyInfoInputs.cache
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.AssemblyInfo.cs
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.csproj.CoreCompileInputs.cache
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog..A0AFAC00.Up2Date
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.dll
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\refint\Catalog.Domain.dll
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.pdb
+D:\eshop\Catalog.Domain\obj\Debug\net8.0\ref\Catalog.Domain.dll
